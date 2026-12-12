@@ -10,8 +10,8 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | iat-123 | | | Chu trình 1 `cong-phe-duyet.csv`, chu trình 2 `tai-hien.csv`, chu trình 3 ba dòng đầu `nguong.csv`; Lab 11 Phần B |
+| 2 | doanlong9304 | | | Lab 11 Phần A bước 1–6 (sổ mô hình, dòng `LECH_TY_LE_DUYET`, nhật ký giám sát); `bao-cao-vong-doi.md` mục 6; `ma-tran-kiem-soat.csv`; Charter mục "Vòng đời mô hình" |
 
 ## Vai trong ba chu trình và Lab 11
 
