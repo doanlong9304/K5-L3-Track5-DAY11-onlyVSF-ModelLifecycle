@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Đầu vào tháng t cùng phân phối với tập gốc | Phân phối đã khác tập gốc | 0.05 | Một phía (chỉ PSI lớn mới là trôi; PSI luôn ≥ 0) |
+| Đặc trưng × tháng | Ở mỗi ô, phân phối đặc trưng tháng đó giống tập gốc | Phân phối ở ô đó khác tập gốc | 0.05 cho cả họ 24 phép kiểm, hiệu chỉnh bằng Bonferroni hoặc Benjamini–Hochberg | Một phía (chỉ đuôi trên của χ², vì càng lớn càng khác) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ đề xuất duyệt không đổi so với mức gốc | Tỷ lệ đã dịch chuyển kể từ một quyết định nào đó | Không dùng α cố định: ngưỡng h = 5, k = 0.5 của CUSUM, chấp nhận trung bình khoảng 465 quyết định có một báo động sai mỗi phía (ARL0) | Hai phía (tăng hay giảm đều đáng lo, ví dụ ngưỡng bị hạ thì tỷ lệ duyệt tăng) |
+| DI giới tính tháng t | DI tháng t ≥ 0.80 | DI tháng t < 0.80 | 0.05 | Một phía (chỉ lo DI xuống thấp) |
 
 ## 1 · PSI dưới H0
 
