@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 11
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm**: onlyVSF
+- **Lớp**: K5-L3
 - **Nhóm đọc chéo ma trận kiểm soát của chúng tôi**
 
 ## Thành viên
