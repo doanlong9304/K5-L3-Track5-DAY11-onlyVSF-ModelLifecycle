@@ -28,6 +28,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
+### @iat-123
+
+- Việc đã làm: Đăng ký trước H0, H1, α và chiều cho bốn phép kiểm ở Phần B, commit riêng trước khi chạy `kiem_dinh.py`, rồi đọc kết quả: ở n = 800, phân vị 99 của PSI chỉ là 0.019.
+- Điều học được: Quy tắc PSI 0.10/0.25 không gắn với tỷ lệ báo động sai nào. Ở n = 800, khi không có trôi thì PSI hiếm khi quá 0.019, nên p-value chỉ nói "khó là nhiễu", còn độ lớn mới nói mức nghiêm trọng.
+
 ### @ten-github
 
 - Việc đã làm:
