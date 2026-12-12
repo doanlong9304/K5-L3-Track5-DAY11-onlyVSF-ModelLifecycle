@@ -12,4 +12,4 @@
 
 - `theo-doi.md`, `canh-bao.md`
 - `nhat-ky-thay-doi.csv`, `nhat-ky-van-hanh.csv`, `so-mo-hinh.json`
-- `scripts/tai_hien.py` — đã đối chiếu logic; không chạy được lệnh vì môi trường không có Python.
+- `scripts/tai_hien.py --thang T6`: đã chạy, 84 hồ sơ bị đề xuất khác đi (36 nữ, 48 nam). Sổ đăng ký đã qua cổng tới VAN_HANH bằng `dang_ky.py` (bước 2–4 bị cổng từ chối, bước 5–6 được duyệt).

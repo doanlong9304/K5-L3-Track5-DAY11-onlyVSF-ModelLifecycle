@@ -1,7 +1,7 @@
 thang,muc,loai,hanh_dong,nguoi_quyet,ghi_chu
-T1,BINH_THUONG,KHONG,"Tiếp tục giám sát định kỳ.",CHU_HT;RR_AI,"Tất cả chỉ số trong ngưỡng."
-T2,BINH_THUONG,KHONG,"Tiếp tục giám sát định kỳ.",CHU_HT;RR_AI,"Tất cả chỉ số trong ngưỡng."
-T3,CANH_BAO,PSI_DAU_VAO,"Rà soát phân phối đầu vào và đặc trưng kinh nghiệm; đối chiếu nhật ký thay đổi; tiếp tục theo dõi.",CHU_HT;RR_AI,"PSI lớn nhất 0.17, ở số năm kinh nghiệm."
-T4,DUNG,"PSI_DAU_VAO;TY_LE_KHOP;LECH_TY_LE_DUYET","Tạm dừng đề xuất tự động, nhân viên xét tay; điều tra thay đổi bộ đề và báo Ủy ban.",CHU_HT;RR_AI,"PSI điểm bài kiểm tra 1.29; tỷ lệ khớp 0.57; lệch tỷ lệ duyệt 0.32."
-T5,CANH_BAO,"PSI_DAU_VAO;DI_GIOI_TINH","Rà soát công bằng theo giới và nhóm kinh nghiệm thấp; đối chiếu thay đổi nghiệp vụ và dữ liệu nguồn; báo RR_AI.",CHU_HT;RR_AI,"PSI lớn nhất 0.18; DI giới tính 0.83."
-T6,DUNG,"DI_GIOI_TINH;PSI_DAU_VAO;LECH_TY_LE_DUYET","Tạm dừng đề xuất tự động, nhân viên xét tay; kiểm định lại công bằng; báo Ủy ban và Pháp chế.",CHU_HT;RR_AI,"DI giới tính 0.62 chạm ngưỡng dừng; PSI 0.17 và lệch tỷ lệ duyệt 0.14 chạm ngưỡng cảnh báo."
+T1,BINH_THUONG,ON_DINH,TIEP_TUC,RR_AI,Tất cả chỉ số trong ngưỡng; tiếp tục giám sát định kỳ.
+T2,BINH_THUONG,ON_DINH,TIEP_TUC,RR_AI,Tất cả chỉ số trong ngưỡng; tiếp tục giám sát định kỳ.
+T3,CANH_BAO,TROI_DU_LIEU,DIEU_TRA,RR_AI,PSI lớn nhất 0.17 ở số năm kinh nghiệm; trùng chiến dịch tuyển tài xế mới vào nghề (TD-02); rà soát phân phối đầu vào và tiếp tục theo dõi.
+T4,DUNG,TROI_DU_LIEU,TAM_DUNG,CHU_HT,PSI điểm bài kiểm tra 1.29; tỷ lệ khớp 0.57; lệch tỷ lệ duyệt 0.32; nguyên nhân là đổi sang đề B không báo chủ mô hình (TD-03); tạm dừng đề xuất tự động và báo Ủy ban.
+T5,CANH_BAO,TROI_CONG_BANG,DIEU_TRA,RR_AI,PSI lớn nhất 0.18; DI giới tính 0.83; tỷ lệ khớp 0.64; nhiều ứng viên nữ mới vào nghề (TD-05); rà soát công bằng theo giới và nhóm ít kinh nghiệm.
+T6,DUNG,THAY_DOI_KHONG_DUYET,TAM_DUNG,CHU_HT,DI giới tính 0.62 chạm ngưỡng dừng; ngưỡng 0.58 trong nhật ký khác ngưỡng được duyệt 0.50 và không có dòng nhật ký thay đổi; tạm dừng và báo Ủy ban và Pháp chế.

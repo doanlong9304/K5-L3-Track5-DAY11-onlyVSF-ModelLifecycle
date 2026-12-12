@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | iat-123 | | | Chu trình 1 `cong-phe-duyet.csv`, chu trình 2 `tai-hien.csv`, chu trình 3 ba dòng đầu `nguong.csv`; Lab 11 Phần B |
 | 2 | doanlong9304 | | | Lab 11 Phần A bước 1–6 (sổ mô hình, dòng `LECH_TY_LE_DUYET`, nhật ký giám sát, `bao-cao-vong-doi.md` mục 1–5, `lab-11.md`) |
-| 3 | | | | `bao-cao-vong-doi.md` mục 6 (đối chiếu ca thật); `ma-tran-kiem-soat.csv`; Charter mục "Vòng đời mô hình" |
+| 3 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | `bao-cao-vong-doi.md` mục 6 (đối chiếu ca thật); `ma-tran-kiem-soat.csv`; Charter mục "Vòng đời mô hình" |
 
 ## Vai trong ba chu trình và Lab 11
 
@@ -33,6 +33,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Đăng ký trước H0, H1, α và chiều cho bốn phép kiểm ở Phần B, commit riêng trước khi chạy `kiem_dinh.py`, rồi đọc kết quả: ở n = 800, phân vị 99 của PSI chỉ là 0.019.
 - Điều học được: Quy tắc PSI 0.10/0.25 không gắn với tỷ lệ báo động sai nào. Ở n = 800, khi không có trôi thì PSI hiếm khi quá 0.019, nên p-value chỉ nói "khó là nhiễu", còn độ lớn mới nói mức nghiêm trọng.
+
+### @CapybaraSlayer96
+
+- Việc đã làm: Điền mục 6 của `bao-cao-vong-doi.md` (Knight Capital xếp `THAY_DOI_KHONG_DUYET`, nối với T6; Apple Card; ba thành phần thẩm định của SR 11-7), lập `ma-tran-kiem-soat.csv` tám dòng và mục "Vòng đời mô hình" của Charter.
+- Điều học được: Knight Capital có 97 email cảnh báo trước giờ mở cửa mà không ai dừng hệ thống, vì cảnh báo không có người chịu và hành động đã thống nhất. Ngưỡng chỉ có tác dụng khi đi kèm con số, người có quyền dừng và hành động.
 
 ### @doanlong9304
 
