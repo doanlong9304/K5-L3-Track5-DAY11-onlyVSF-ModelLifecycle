@@ -1,6 +1,6 @@
 cong,ten,bang_chung,nguoi_ky,ly_do
-G1,Duyệt thiết kế,EV-AIIA,CHU_HT,Trước khi xây phải biết mô hình tác động tới ứng viên thế nào và ai thách thức đánh giá đó
-G2,Duyệt dữ liệu,EV-DS,CHU_DL,"Datasheet hay DPIA cho biết dữ liệu hồ sơ tài xế lấy từ đâu, có được dùng để huấn luyện không, và người có quyền với dữ liệu ký"
-G3,Kiểm định độc lập,EV-KD,KD,Người không xây mô hình kiểm lại độc lập; họ ký báo cáo nhưng không phê duyệt
-G4,Duyệt triển khai,EV-GS,UB_AI,"Trước khi cho chạy phải có cách giám sát (ngưỡng, người dừng); hệ thống cấp 3 do Ủy ban duyệt"
-G5,Rà soát sau triển khai,EV-RS,RR_AI,"Kiểm định có hạn dùng; báo cáo rà soát cho thấy chỉ số giám sát, cảnh báo và quyết định bị đảo kể từ lúc chạy"
+G1,Duyệt thiết kế,EV-AIIA,"CHU_HT; RR_AI thách thức","Trước khi xây cần đánh giá mô hình tác động tới ứng viên thế nào; RR_AI thách thức đánh giá đó."
+G2,Duyệt dữ liệu,"EV-DS; EV-DPIA","CHU_DL; DPO","Datasheet và DPIA cần xác nhận nguồn dữ liệu hồ sơ tài xế, quyền dùng dữ liệu để huấn luyện và việc xử lý dữ liệu cá nhân; chủ dữ liệu duyệt, DPO đồng duyệt."
+G3,Kiểm định độc lập,EV-KD,KD,"Người không xây mô hình kiểm định độc lập và ký báo cáo; nhóm kiểm định không phê duyệt mô hình."
+G4,Duyệt triển khai,"EV-GS; EV-CN",UB_AI,"Trước khi vận hành phải có ngưỡng giám sát, hành động khi chạm ngưỡng và người có quyền dừng; hệ thống cấp 3 cần Ủy ban phê duyệt."
+G5,Rà soát sau triển khai,EV-RS,RR_AI,"Báo cáo rà soát cần ghi chỉ số giám sát, cảnh báo, quyết định bị đảo và thay đổi kể từ khi vận hành; việc kiểm định có hạn dùng và phải được rà soát lại."

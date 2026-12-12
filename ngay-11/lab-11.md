@@ -4,10 +4,12 @@
 
 ## Ba câu
 
-- Tháng 3 và tháng 4 đều có PSI cao. Vì sao nhóm xử lý hai tháng khác nhau: …
-- Tháng 6 không có biểu đồ trôi nào giải thích được tỷ lệ duyệt giảm. Điều gì trong vết kiểm toán đã giải thích, và nếu không có sổ đăng ký thì sao: …
-- Một ngưỡng nhóm đặt ở chu trình 3 mà sau Lab nhóm muốn sửa, và vì sao: …
+- Tháng 3, PSI kinh nghiệm là **0.17**: mức cảnh báo phù hợp để điều tra chiến dịch tuyển tài xế mới vào nghề (`TD-02`). Tháng 4, PSI điểm bài kiểm tra tăng vọt lên **1.29** sau khi đổi sang đề B (`TD-03`); mức độ trôi lớn hơn và thay đổi không được báo cho chủ mô hình nên cần dừng.
+- Tháng 6, nhật ký vận hành ghi ngưỡng **0.58**, nhưng sổ đăng ký vẫn ghi **0.50** và không có dòng đổi ngưỡng tương ứng trong nhật ký thay đổi; đây là lời giải thích cho đề xuất duyệt giảm dù PSI không tăng. Không có sổ đăng ký thì khó xác định ngưỡng nào đã được duyệt, phiên bản nào được phép chạy và liệu quyết định có thể tái hiện được.
+- Sau Lab, tôi sẽ nâng ngưỡng cảnh báo DI giới tính từ **0.85 lên 0.90**: mốc kiểm định là 0.91, nên cảnh báo sớm hơn sẽ giúp điều tra khi chỉ số bắt đầu xấu đi thay vì đợi đến khi DI xuống thấp hơn.
 
 ## Nguồn đã kiểm lại
 
-- …
+- `theo-doi.md`, `canh-bao.md`
+- `nhat-ky-thay-doi.csv`, `nhat-ky-van-hanh.csv`, `so-mo-hinh.json`
+- `scripts/tai_hien.py` — đã đối chiếu logic; không chạy được lệnh vì môi trường không có Python.
